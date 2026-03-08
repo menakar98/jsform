@@ -1,0 +1,20 @@
+body{
+font-family: Arial;
+margin:40px;
+}
+
+textarea{
+width:300px;
+padding:10px;
+font-size:16px;
+}
+
+#counter{
+margin-top:10px;
+color:blue;
+}
+
+#warning{
+color:red;
+font-weight:bold;
+}
